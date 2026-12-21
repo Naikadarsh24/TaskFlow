@@ -1,43 +1,69 @@
 # TaskFlow – Smart Task Management System
 
-## SEPM Mini Project
+## Software Engineering and Project Management
+### Mini Project
 
-### Project Description
-TaskFlow is a web-based task management system
-that helps users organize, prioritize and track
-their daily tasks efficiently.
+## 1. Introduction
 
-### Objectives
+TaskFlow is a web-based application designed
+to help users manage their daily tasks,
+prioritize activities and track deadlines.
+
+## 2. Problem Statement
+
+Students often face difficulties in managing
+multiple assignments, deadlines and daily
+activities.
+
+TaskFlow provides a centralized platform
+to organize and monitor these activities.
+
+## 3. Objectives
+
 - Improve time management
-- Organize daily activities
+- Increase productivity
 - Track task completion
 - Reduce missed deadlines
+- Recommend important tasks
 
-### Planned Features
-- User Login and Registration
-- Create Tasks
-- Update Tasks
+## 4. Planned Features
+
+- User Registration and Login
+- Add Tasks
+- Edit Tasks
 - Delete Tasks
 - Priority Management
 - Deadline Tracking
-- Smart Task Recommendations
+- Smart Task Recommendation
 - Progress Dashboard
 
-### Technologies Used
+## 5. Technology Stack
+
 - HTML
 - CSS
 - JavaScript
 - Python Flask
 - SQLite
 
-### Software Development Model
-Agile Methodology
+## 6. Team Members
 
-### Project Management Tools
+| Name | Role |
+|------|------|
+| Adarsh Naik | Frontend Developer |
+| Abhay  | Backend Developer |
+
+## 7. Development Methodology
+
+Agile Software Development
+
+## 8. Project Management Tools
+
 - GitHub Issues
 - GitHub Projects
 - GitHub Branches
 - Pull Requests
+- GitHub Codespaces
 
-### Project Status
+## 9. Project Status
+
 Under Development
